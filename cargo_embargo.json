@@ -1,0 +1,26 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_spirv_license": "external_rust_crates_spirv-0.4_license",
+    "librustc_hash": "librustc_hash_1",
+    "libspirv": "libspirv_0_4"
+  },
+  "package": {
+    "rspirv": {
+      "license_text": [
+        ":external_rust_rspirv_license_text"
+      ]
+    },
+    "spirv": {
+      "license_text": [
+        ":external_rust_rspirv_license_text"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "rspirv-autogen",
+    "rspirv-dis"
+  ]
+}
